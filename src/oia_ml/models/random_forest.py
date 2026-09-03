@@ -1,5 +1,5 @@
 from sklearn.ensemble import RandomForestClassifier
-from src.oia_ml.core.model import BaseModel
+from oia_ml.core.model import BaseModel
 
 
 class RandomForestModel(BaseModel):
